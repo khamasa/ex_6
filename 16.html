@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Sort Array</title>
+</head>
+<body>
+  <h3>Sort an Array in Ascending Order</h3>
+
+  <input id="sortInput" type="text" placeholder="e.g. 4,1,9,2">
+  <button onclick="sortArray()">Sort</button>
+
+  <p id="sortResult"></p>
+
+  <script>
+    function sortArray() {
+      var arr = document.getElementById("sortInput").value.split(',').map(Number);
+      arr.sort(function(a, b) { return a - b; });
+      document.getElementById("sortResult").innerText = "Sorted: " + arr.join(', ');
+    }
+  </script>
+</body>
+</html>

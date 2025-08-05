@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>FizzBuzz</title>
+</head>
+<body>
+  <h3>FizzBuzz (1 to 100)</h3>
+  <button onclick="runFizzBuzz()">Run</button>
+  <pre id="fizzResult"></pre>
+
+  <script>
+    function runFizzBuzz() {
+      var output = "";
+      for (var i = 1; i <= 100; i++) {
+        if (i % 3 === 0 && i % 5 === 0) output += "FizzBuzz\n";
+        else if (i % 3 === 0) output += "Fizz\n";
+        else if (i % 5 === 0) output += "Buzz\n";
+        else output += i + "\n";
+      }
+      document.getElementById("fizzResult").innerText = output;
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Sum from 1 to N</title>
+</head>
+<body>
+  <h3>Sum of Numbers from 1 to N</h3>
+
+  <input id="number" type="number" placeholder="Enter a number">
+  <button onclick="sumToN()">Calculate Sum</button>
+
+  <p id="result"></p>
+
+  <script>
+    function sumToN() {
+      var n = parseInt(document.getElementById("number").value);
+      var sum = 0;
+      for (var i = 1; i <= n; i++) {
+        sum += i;
+      }
+      document.getElementById("result").innerText = "Sum = " + sum;
+    }
+  </script>
+</body>
+</html>

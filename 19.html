@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Check Prime</title>
+</head>
+<body>
+  <h3>Check if a Number is Prime</h3>
+
+  <input id="primeInput" type="number" placeholder="Enter a number">
+  <button onclick="checkPrime()">Check</button>
+
+  <p id="primeResult"></p>
+
+  <script>
+    function checkPrime() {
+      var num = parseInt(document.getElementById("primeInput").value);
+      var isPrime = true;
+
+      if (num <= 1) {
+        isPrime = false;
+      } else {
+        for (var i = 2; i <= Math.sqrt(num); i++) {
+          if (num % i === 0) {
+            isPrime = false;
+            break;
+          }
+        }
+      }
+
+      document.getElementById("primeResult").innerText = 
+        isPrime ? num + " is a Prime Number" : num + " is not a Prime Number";
+    }
+  </script>
+</body>
+</html>

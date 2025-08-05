@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Merge Arrays</title>
+</head>
+<body>
+  <h3>Merge Two Arrays Without Duplicates</h3>
+
+  <input id="arr1" type="text" placeholder="Array 1 (e.g. 1,2,3)">
+  <input id="arr2" type="text" placeholder="Array 2 (e.g. 3,4,5)">
+  <button onclick="mergeArrays()">Merge</button>
+
+  <p id="mergeResult"></p>
+
+  <script>
+    function mergeArrays() {
+      var array1 = document.getElementById("arr1").value.split(',').map(Number);
+      var array2 = document.getElementById("arr2").value.split(',').map(Number);
+      var merged = [...new Set([...array1, ...array2])];
+
+      document.getElementById("mergeResult").innerText = "Merged: " + merged.join(', ');
+    }
+  </script>
+</body>
+</html>

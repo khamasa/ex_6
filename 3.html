@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Max of Three Numbers</title>
+</head>
+<body>
+  <h3>Find Maximum of Three Numbers</h3>
+
+  <input id="num1" type="number" placeholder="First number">
+  <input id="num2" type="number" placeholder="Second number">
+  <input id="num3" type="number" placeholder="Third number">
+  <button onclick="findMax()">Find Max</button>
+
+  <p id="result"></p>
+
+  <script>
+    function findMax() {
+      var a = parseFloat(document.getElementById("num1").value);
+      var b = parseFloat(document.getElementById("num2").value);
+      var c = parseFloat(document.getElementById("num3").value);
+      var max = a;
+
+      if (b > max) max = b;
+      if (c > max) max = c;
+
+      document.getElementById("result").innerText = "Maximum is: " + max;
+    }
+  </script>
+</body>
+</html>

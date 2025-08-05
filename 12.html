@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Palindrome Checker</title>
+</head>
+<body>
+  <h3>Palindrome Checker</h3>
+
+  <input id="palInput" type="text" placeholder="Enter a word">
+  <button onclick="checkPalindrome()">Check</button>
+
+  <p id="palResult"></p>
+
+  <script>
+    function checkPalindrome() {
+      var str = document.getElementById("palInput").value;
+      var reversed = str.split('').reverse().join('');
+      var result = (str === reversed) ? "Yes, it's a palindrome" : "No, it's not";
+      document.getElementById("palResult").innerText = result;
+    }
+  </script>
+</body>
+</html>

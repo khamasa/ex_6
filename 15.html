@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Find Index</title>
+</head>
+<body>
+  <h3>Find Index of a Value in an Array</h3>
+
+  <input id="arrayInput" type="text" placeholder="e.g. 5,8,10,3">
+  <input id="valueInput" type="number" placeholder="Value to find">
+  <button onclick="findIndex()">Find Index</button>
+
+  <p id="indexResult"></p>
+
+  <script>
+    function findIndex() {
+      var arr = document.getElementById("arrayInput").value.split(',').map(Number);
+      var val = parseFloat(document.getElementById("valueInput").value);
+      var index = -1;
+
+      for (var i = 0; i < arr.length; i++) {
+        if (arr[i] === val) {
+          index = i;
+          break;
+        }
+      }
+
+      document.getElementById("indexResult").innerText = 
+        index !== -1 ? "Index: " + index : "Value not found";
+    }
+  </script>
+</body>
+</html>

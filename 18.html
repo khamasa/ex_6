@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Find Duplicates</title>
+</head>
+<body>
+  <h3>Find Duplicates in an Array</h3>
+
+  <input id="dupInput" type="text" placeholder="Enter numbers (e.g. 1,2,2,3,3,4)">
+  <button onclick="findDuplicates()">Find Duplicates</button>
+
+  <p id="dupResult"></p>
+
+  <script>
+    function findDuplicates() {
+      var arr = document.getElementById("dupInput").value.split(',').map(Number);
+      var seen = {};
+      var duplicates = [];
+
+      for (var i = 0; i < arr.length; i++) {
+        if (seen[arr[i]]) {
+          if (!duplicates.includes(arr[i])) {
+            duplicates.push(arr[i]);
+          }
+        } else {
+          seen[arr[i]] = true;
+        }
+      }
+
+      document.getElementById("dupResult").innerText = "Duplicates: " + duplicates.join(', ');
+    }
+  </script>
+</body>
+</html>

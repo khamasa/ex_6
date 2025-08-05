@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Find Max</title>
+</head>
+<body>
+  <h3>Find Maximum in an Array</h3>
+
+  <input id="maxInput" type="text" placeholder="Enter numbers (e.g. 3,8,2)">
+  <button onclick="findMax()">Find Max</button>
+
+  <p id="maxResult"></p>
+
+  <script>
+    function findMax() {
+      var input = document.getElementById("maxInput").value;
+      var numbers = input.split(',').map(Number);
+      var max = numbers[0];
+      for (var i = 1; i < numbers.length; i++) {
+        if (numbers[i] > max) {
+          max = numbers[i];
+        }
+      }
+      document.getElementById("maxResult").innerText = "Maximum number: " + max;
+    }
+  </script>
+</body>
+</html>

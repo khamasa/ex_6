@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Factorial</title>
+</head>
+<body>
+  <h3>Factorial of a Number</h3>
+
+  <input id="factInput" type="number" placeholder="Enter a number">
+  <button onclick="findFactorial()">Calculate</button>
+
+  <p id="factResult"></p>
+
+  <script>
+    function findFactorial() {
+      var n = parseInt(document.getElementById("factInput").value);
+      var fact = 1;
+      for (var i = 2; i <= n; i++) {
+        fact *= i;
+      }
+      document.getElementById("factResult").innerText = "Factorial: " + fact;
+    }
+  </script>
+</body>
+</html>
